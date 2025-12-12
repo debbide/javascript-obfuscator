@@ -1,3 +1,19 @@
+> [!IMPORTANT]
+> ## 声明 / Disclaimer
+> 
+> 本仓库仅在原作者 [sanex3339](https://github.com/sanex3339) 的 [javascript-obfuscator](https://github.com/javascript-obfuscator/javascript-obfuscator) 项目基础上构建 Docker 镜像，**仅供个人学习和使用**。
+> 
+> **请支持原作者！**
+> - 🌟 给原项目 Star: [javascript-obfuscator](https://github.com/javascript-obfuscator/javascript-obfuscator)
+> - 💖 赞助原作者: [GitHub Sponsors](https://github.com/sponsors/sanex3339)
+> - 🌐 使用官方在线版本: [obfuscator.io](https://obfuscator.io)
+> 
+> This repository only builds a Docker image based on the original [javascript-obfuscator](https://github.com/javascript-obfuscator/javascript-obfuscator) project by [sanex3339](https://github.com/sanex3339), **for personal learning and use only**.
+> 
+> **Please support the original author!**
+
+---
+
 <!--
   Title: JavaScript Obfuscator
   Description: A powerful obfuscator for JavaScript and Node.js.
